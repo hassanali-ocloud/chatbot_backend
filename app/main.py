@@ -6,6 +6,8 @@ from app.utils.logger import get_logger
 from app.config.settings import settings
 from fastapi.middleware.cors import CORSMiddleware
 
+import utils.transport
+import utils.session
 logger = get_logger(__name__)
 
 @asynccontextmanager
